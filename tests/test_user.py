@@ -1,15 +1,35 @@
-def test_user_name():
-    user = {
-        "name": "Lola", 
-        "job": "QA Engineer"
-        }
+requests = [
+    {
+        "id": 1,
+        "equipment": "Printer",
+        "status": "new",
+        "priority": "high"
+    },
+    {
+        "id": 2,
+        "equipment": "Scanner",
+        "status": "completed",
+        "priority": "low"
+    },
+    {
+        "id": 3,
+        "equipment": "Monitor",
+        "status": "new",
+        "priority": "medium"
+    },
+    {
+        "id": 4,
+        "equipment": "Keyboard",
+        "status": "new",
+        "priority": "high"
+    }
+]
 
-    assert user["name"] == "Lola"
+new_requests = [ ]
+for request in requests:
+     if request.get("status") == "new":
+         new_requests.append(request)
 
-
-def test_user_job():
-      user = {
-                "name": "Lola", 
-                "job": "QA Engineer"
-        }
-      assert user["job"] == "QA"
+for request in new_requests:
+        print(request.get("equipment"))
+print("Всего новых заявок:", len(new_requests))
