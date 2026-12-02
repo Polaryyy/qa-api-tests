@@ -6,8 +6,10 @@ headers = {
     "Accept": "application/json"
 }
 
+
 params = {
-    "id": 2
+    "id": 2,
+    "name": "Polina"
 }
 
 response = requests.get(url, headers=headers, params=params)
